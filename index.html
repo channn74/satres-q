@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SATRES-Q Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="dashboard">
+    <section class="hero card">
+      <div>
+        <p class="eyebrow">Emergency Monitoring Center</p>
+        <h1>SATRES-Q Dashboard</h1>
+        <p class="subtitle">Pantau status wilayah, laporan darurat, dan koneksi satelit dalam satu tampilan.</p>
+      </div>
+
+      <div class="hero-actions">
+        <button onclick="showAlert()">Check Disaster Status</button>
+        <span class="live-pill">Live data</span>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Ringkasan status">
+      <article class="stat-card">
+        <span class="stat-label">Wilayah Aman</span>
+        <strong>18</strong>
+        <small>zona dalam pemantauan normal</small>
+      </article>
+      <article class="stat-card warning">
+        <span class="stat-label">Peringatan</span>
+        <strong>4</strong>
+        <small>butuh perhatian dalam 24 jam</small>
+      </article>
+      <article class="stat-card danger">
+        <span class="stat-label">Darurat</span>
+        <strong>1</strong>
+        <small>status aktif dan ditangani</small>
+      </article>
+      <article class="stat-card success">
+        <span class="stat-label">Koneksi Satelit</span>
+        <strong>Online</strong>
+        <small>sinkronisasi terakhir 2 menit lalu</small>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="card panel">
+        <h2>Status Terkini</h2>
+        <p id="status">Tekan tombol untuk menampilkan status sistem.</p>
+        <div class="progress">
+          <div class="progress-bar" style="width: 82%"></div>
+        </div>
+        <div class="meta-row">
+          <span>Stabilitas Sistem</span>
+          <strong>82%</strong>
+        </div>
+      </article>
+
+      <article class="card panel">
+        <h2>Alert Cepat</h2>
+        <ul class="alert-list">
+          <li><span class="dot warning-dot"></span> Potensi hujan lebat di wilayah utara</li>
+          <li><span class="dot danger-dot"></span> Akses jalan utama di zona A terputus</li>
+          <li><span class="dot success-dot"></span> Tim respons siaga di posko utama</li>
+        </ul>
+      </article>
+
+      <article class="card panel wide">
+        <h2>Area Prioritas</h2>
+        <div class="zone-list">
+          <div class="zone-item">
+            <div>
+              <strong>Zona A</strong>
+              <p>Banjir ringan, pantau debit air.</p>
+            </div>
+            <span class="badge danger-badge">Darurat</span>
+          </div>
+          <div class="zone-item">
+            <div>
+              <strong>Zona B</strong>
+              <p>Cuaca ekstrem, siapkan evakuasi.</p>
+            </div>
+            <span class="badge warning-badge">Siaga</span>
+          </div>
+          <div class="zone-item">
+            <div>
+              <strong>Zona C</strong>
+              <p>Kondisi normal, monitoring rutin.</p>
+            </div>
+            <span class="badge success-badge">Aman</span>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
